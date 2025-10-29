@@ -11,13 +11,15 @@ copyright = u"2025, Anastasia Ma"
 author = u"Anastasia Ma"
 
 # -- General configuration ---------------------------------------------------
+import os, sys
+sys.path.insert(0, os.path.abspath('../src'))
 
 # Add any Sphinx extension module names here, as strings. They can be
 # extensions coming with Sphinx (named 'sphinx.ext.*') or your custom
 # ones.
 extensions = [
     "myst_nb",
-    "autoapi.extension",
+    "sphinx.ext.autodoc",
     "sphinx.ext.napoleon",
     "sphinx.ext.viewcode",
 ]
